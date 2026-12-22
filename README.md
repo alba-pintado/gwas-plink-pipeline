@@ -1,5 +1,7 @@
 # gwas-plink-pipeline
 
+<p align="center"><img src="docs/banner.png" alt="Project banner" width="100%"></p>
+
 [![CI](https://github.com/alba-pintado/gwas-plink-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/alba-pintado/gwas-plink-pipeline/actions/workflows/ci.yml)
 ![Snakemake](https://img.shields.io/badge/snakemake-≥8-EC6C97)
 ![PLINK](https://img.shields.io/badge/PLINK-1.9%20%2B%202.0-7A2048)
