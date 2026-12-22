@@ -1,0 +1,20 @@
+# ── gwas-plink-pipeline configuration ─────────────────────────────────────────
+input: ""                       # PLINK prefix of your data (.bed/.bim/.fam). Empty = simulate a synthetic cohort
+simulate: {n: 2000, snps: 20000, seed: 2026}
+
+qc:                             # thresholds follow Marees et al. (2018)
+  geno_loose: 0.2               # step 1: SNP missingness (loose, then strict)
+  mind_loose: 0.2
+  geno: 0.02
+  mind: 0.02
+  maf: 0.01
+  hwe: 1.0e-6                   # in controls only
+  het_sd: 3                     # heterozygosity outliers: mean ± 3 SD
+  pi_hat: 0.2                   # relatedness (second degree or closer)
+  prune: "50 5 0.2"             # --indep-pairwise window step r²
+
+association:
+  n_pcs: 10                     # principal components used as covariates
+  covariates: [sex]             # extra covariates from the .fam
+  gw_threshold: 5.0e-8
+  suggestive: 1.0e-5

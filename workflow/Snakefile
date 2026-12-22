@@ -1,0 +1,18 @@
+"""
+gwas-plink-pipeline · case-control GWAS with PLINK 1.9 / 2
+genotypes → QC (missingness · sex · MAF · HWE · heterozygosity · relatedness)
+          → LD pruning → PCA → logistic regression (sex + PCs) → Manhattan · QQ · report
+"""
+configfile: "config/config.yaml"
+QC = config["qc"]
+RAW = config["input"] or "results/00_raw/cohort"
+
+include: "rules/qc.smk"
+include: "rules/association.smk"
+
+rule all:
+    input:
+        "results/report/summary.md",
+        "results/report/manhattan.png",
+        "results/report/qq.png",
+        "results/report/pca.png",

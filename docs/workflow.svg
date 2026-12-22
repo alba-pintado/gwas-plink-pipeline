@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 938 418" width="938" height="418" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#EC6C97"/></marker></defs>
+<rect width="938" height="418" rx="18" fill="#FFF9FB" stroke="#F3BBCF"/>
+<text x="24" y="36" font-size="19" font-weight="700" fill="#7A2048">gwas-plink-pipeline · from genotypes to associated loci</text>
+<circle cx="904" cy="30" r="7" fill="#EC6C97"/><circle cx="884" cy="30" r="5" fill="#F8C8D8"/>
+<line x1="682" y1="347.0" x2="724" y2="347.0" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="446" y1="347.0" x2="488" y2="347.0" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="210" y1="347.0" x2="252" y2="347.0" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="115.0" y1="260" x2="115.0" y2="306" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="256" y1="223.0" x2="214" y2="223.0" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="492" y1="223.0" x2="450" y2="223.0" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="728" y1="223.0" x2="686" y2="223.0" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="823.0" y1="136" x2="823.0" y2="182" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="682" y1="99.0" x2="724" y2="99.0" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="446" y1="99.0" x2="488" y2="99.0" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="210" y1="99.0" x2="252" y2="99.0" stroke="#EC6C97" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="20" y="62" width="190" height="74" rx="12" fill="#FCE4EC" stroke="#EC6C97" stroke-width="2"/>
+<text x="115.0" y="96.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">Genotypes</text>
+<text x="115.0" y="112.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">PLINK .bed/.bim/.fam</text>
+<rect x="256" y="62" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="351.0" y="96.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">Missingness</text>
+<text x="351.0" y="112.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">--geno / --mind</text>
+<rect x="492" y="62" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="587.0" y="96.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">Sex check</text>
+<text x="587.0" y="112.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">X homozygosity (F)</text>
+<rect x="728" y="62" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="823.0" y="96.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">MAF + HWE</text>
+<text x="823.0" y="112.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">autosomes · controls</text>
+<rect x="728" y="186" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="823.0" y="220.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">LD pruning</text>
+<text x="823.0" y="236.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">--indep-pairwise</text>
+<rect x="492" y="186" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="587.0" y="220.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">Heterozygosity</text>
+<text x="587.0" y="236.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">mean ± 3 SD</text>
+<rect x="256" y="186" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="351.0" y="220.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">Relatedness</text>
+<text x="351.0" y="236.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">IBD · PI_HAT &gt; 0.2</text>
+<rect x="20" y="186" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="115.0" y="220.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">PCA</text>
+<text x="115.0" y="236.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">plink2 --pca 10</text>
+<rect x="20" y="310" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="115.0" y="344.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">Logistic GLM</text>
+<text x="115.0" y="360.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">sex + 10 PCs</text>
+<rect x="256" y="310" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="351.0" y="344.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">Manhattan · QQ</text>
+<text x="351.0" y="360.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">λGC</text>
+<rect x="492" y="310" width="190" height="74" rx="12" fill="#fff" stroke="#EC6C97" stroke-width="2"/>
+<text x="587.0" y="344.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">Top loci</text>
+<text x="587.0" y="360.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">p &lt; 5×10⁻⁸</text>
+<rect x="728" y="310" width="190" height="74" rx="12" fill="#FCE4EC" stroke="#EC6C97" stroke-width="2"/>
+<text x="823.0" y="336.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7A2048">Report</text>
+<text x="823.0" y="352.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">QC funnel +</text>
+<text x="823.0" y="368.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3b2a33">benchmark</text>
+</svg>
