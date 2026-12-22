@@ -23,7 +23,7 @@ jobs:
         run: |
           cat results/report/summary.md
           grep -q "Causal loci recovered (p < 5e-08) | \*\*10/10\*\*" results/report/summary.md
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: report
